@@ -1,11 +1,9 @@
 #My digital literacy & AI portfolio
 
 ##About me
-
 My name is Seth Sovong, and I study telecommunication and networking engineer.
 
 ##What i learned
-
 1. Understanding How AI Works
 Word Predictor, Not a Truth Machine: AI models generate responses by predicting the most statistically likely next word based on patterns in their training data.
 No Built-in fact checker. 
@@ -28,7 +26,6 @@ Data Privacy: Avoiding the input of sensitive personal information (PII), passwo
 Online Safety: Staying alert to AI-powered scams, phishing, deepfakes, and misinformation.
 
 ##tool i used
-
 -Zotero: saved and cited source
 -Chatgpt: answer my research question and give source
 -gemini: answer my research question and give source
